@@ -1134,7 +1134,11 @@ JavaScript inawezesha [closures](https://developer.mozilla.org/en-US/docs/Web/Ja
 
 </Note>
 
+<<<<<<< HEAD
 Sasa unaweza kuongeza alama za X kwenye ubao... lakini tu kwenye Square ya juu kushoto. Kazi yako ya `handleClick` imewekewa mpangilio wa kuboresha index ya Square ya juu kushoto (`0`). Hebu tuiboreshe function ya `handleClick` ili iweze kuboresha Square yoyote. Ongeza hoja `i` kwenye function ya `handleClick` inayochukua index ya Square inayosasishwa:
+=======
+Now you can add X's to the board...  but only to the upper left square. Your `handleClick` function is hardcoded to update the index for the upper left square (`0`). Let's update `handleClick` to be able to update any square. Add a parameter `i` to the `handleClick` function that takes the index of the square to update:
+>>>>>>> db4c455c987537e4f28a0ac10aa79f81e7756f05
 
 ```js
 export default function Board() {
